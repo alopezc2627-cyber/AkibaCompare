@@ -1,0 +1,17 @@
+{
+  "name": "AkibaCompare",
+  "short_name": "AkibaCompare",
+  "description": "Comparador de precios de coleccionables anime, Funko Pop, tiendas físicas, apartado Gacha y ruleta.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F7F5",
+  "theme_color": "#F7F7F5",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

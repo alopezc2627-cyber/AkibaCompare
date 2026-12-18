@@ -1,0 +1,6 @@
+{
+  "name": "AkibaCompare",
+  "description": "Comparador de precios de coleccionables anime, Funko Pop, tiendas físicas, apartado Gacha y ruleta de catálogo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
