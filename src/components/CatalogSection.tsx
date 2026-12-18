@@ -18,6 +18,7 @@ import {
 } from '../data/catalog';
 import { CatalogItem, Franchise, ProductCategory } from '../types/catalog';
 import { ProductArtwork } from './ProductArtwork';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface CatalogSectionProps {
   items: CatalogItem[];
@@ -124,6 +125,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
             >
               Probar ruleta
             </button>
+            <PWAInstallButton />
           </div>
         </div>
 

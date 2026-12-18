@@ -4,7 +4,9 @@ import { BrandIcon } from './components/BrandIcon';
 import { CatalogSection } from './components/CatalogSection';
 import { CollectionDrawer } from './components/CollectionDrawer';
 import { GachaSection } from './components/GachaSection';
+import { OfflineIndicator } from './components/OfflineIndicator';
 import { PriceComparator } from './components/PriceComparator';
+import { PWAInstallButton } from './components/PWAInstallButton';
 import { RouletteSection } from './components/RouletteSection';
 import { CATALOG_ITEMS, getOverallLowestPrice } from './data/catalog';
 import {
@@ -252,20 +254,23 @@ export default function App() {
               </p>
             </div>
           </div>
-          <div className="hidden sm:flex items-center gap-5 whitespace-nowrap">
+          <div className="flex flex-wrap items-center gap-5 whitespace-nowrap">
             {navItems.map((nav) => (
               <button
                 key={nav.id}
                 type="button"
                 onClick={() => handleSelectSection(nav.id)}
-                className="hover:text-[#141413] cursor-pointer"
+                className="hidden sm:inline-block hover:text-[#141413] cursor-pointer"
               >
                 {nav.label}
               </button>
             ))}
+            <PWAInstallButton variant="compact" />
           </div>
         </div>
       </footer>
+
+      <OfflineIndicator />
 
       {/* Mobile Thumb-Zone Fixed Bottom Tab Bar (Single sticky surface on mobile, <=10% height) */}
       <nav

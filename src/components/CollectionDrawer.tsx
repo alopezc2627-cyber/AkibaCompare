@@ -3,6 +3,7 @@ import { Store, Trash2, X } from 'lucide-react';
 import { formatEUR, getOverallLowestPrice } from '../data/catalog';
 import { CatalogItem, CollectionEntry } from '../types/catalog';
 import { ProductArtwork } from './ProductArtwork';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface CollectionDrawerProps {
   isOpen: boolean;
@@ -132,7 +133,7 @@ export const CollectionDrawer: React.FC<CollectionDrawerProps> = ({
           )}
         </div>
 
-        <div className="p-5 pb-safe border-t border-[#E4E4E0] bg-[#F7F7F5] space-y-1.5">
+        <div className="p-5 pb-safe border-t border-[#E4E4E0] bg-[#F7F7F5] space-y-2.5">
           <div className="flex items-center justify-between text-sm">
             <span className="text-[#52524E]">Valor mínimo estimado (Idealo)</span>
             <span className="text-lg font-bold text-[#141413] font-mono-tabular">
@@ -142,6 +143,9 @@ export const CollectionDrawer: React.FC<CollectionDrawerProps> = ({
           <p className="text-[11px] text-[#6B6B66]">
             Calculado usando el precio más bajo disponible en tiendas comparadas.
           </p>
+          <div className="pt-1">
+            <PWAInstallButton variant="compact" />
+          </div>
         </div>
       </div>
     </div>
